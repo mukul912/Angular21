@@ -11,4 +11,15 @@ export class Profile {
     alert("hey why are you touching me ?")
   }
 
+  count = 0;
+  Counter(action:string){
+    if(action == 'minus' ){
+      this.count>0  && this.count-- 
+    }
+    else {
+      this.count++;
+
+    }
+  }
+
 }
