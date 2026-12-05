@@ -16,4 +16,8 @@ export class App {
     //this.name=20 -- it will give eror in ts cz earlier it was defined as string
     this.name= "Manoj jain"; // this is correct
   }
+
+  getName(){
+    return this.name;
+  }
 }
