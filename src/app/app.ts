@@ -9,4 +9,11 @@ import { RouterOutlet } from '@angular/router';
 })
 export class App {
   protected readonly title = signal('angular-21-tut');
+  name = "Mukul jain";
+  age = 20;
+
+  updateName(){
+    //this.name=20 -- it will give eror in ts cz earlier it was defined as string
+    this.name= "Manoj jain"; // this is correct
+  }
 }
