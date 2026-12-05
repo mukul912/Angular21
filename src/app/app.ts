@@ -5,8 +5,8 @@ import { RouterOutlet } from '@angular/router';
   imports: [RouterOutlet],
   selector: 'app-root',
   styleUrl: './app.css',
-  //templateUrl: './app.html',
-  template: '<h1>inline template {{getName()}}</h1>',
+  templateUrl: './app.html',
+  //template: '<h1>inline template {{getName()}}</h1>',
 })
 export class App {
   protected readonly title = signal('angular-21-tut');
