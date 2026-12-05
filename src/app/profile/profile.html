@@ -4,3 +4,26 @@
 <button (click)="Counter('minus')">-</button>
 <span> {{this.count}} </span>
 <button (click)="Counter('plus')">+</button>
+
+<input type="text" (input)="handleEvent($event.type)">
+
+<input type="text" (change)="handleEvent($event.type)">
+
+<button  (click)="handleEvent($event.type)">Click </button>
+
+<select  id="" name="" (change)="handleEvent($event.type)">
+    <option value="">Car</option>
+    <option value="">Bus</option>
+    <option value="">Train</option>
+</select>
+
+<input  type="text" (blur)="handleEvent($event.type)">
+
+<input  type="text" (focus)="handleEvent($event.type)">
+
+<div class="div1" (mouseleave)="handleEvent($event.type)">
+
+
+</div>
+
+<div class="div2" (mouseenter)="handleEvent($event.type)"></div>

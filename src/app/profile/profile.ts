@@ -22,4 +22,8 @@ export class Profile {
     }
   }
 
+  handleEvent(eventName : string){
+    console.log(eventName)
+  }
+
 }
