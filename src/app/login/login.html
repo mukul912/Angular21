@@ -24,3 +24,16 @@
 <h2> this is signals</h2>
 
 <h4>Signal :: {{count()}}</h4> <button (click)="updateCount()">Update Data</button>
+
+<h1>COMPUTED SIGNAL</h1>
+<P>how normal propery works</P>
+
+<p>height:{{height}}</p>
+<p>area : {{area}}</p>
+<button  (click)="updateheight()">update height</button>
+<br>
+<P>how signals works</P>
+
+<p>height:{{heightcomputed()}}</p>
+<p>area : {{areacomputed()}}</p>
+<button  (click)="updateheightcomputed()">update height</button>
