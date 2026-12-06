@@ -1,1 +1,17 @@
-<p>login works!</p>
+<h1>Property Binding</h1>
+<button disabled> click me </button>
+<br>
+<br>
+<button disabled = {{btndisable}}>click </button>
+<br>
+<br>
+<button [disabled] = btndisable>click </button>  
+<!-- that how Property binds -->
+
+<button (click)="toggle()"> toggle</button>
+
+<input type="text" readonly>
+<input type="text" readonly="{{inputReadonly}}"> 
+<!-- interpolation is not working here  -->
+<input type="text" [readonly]="inputReadonly">
+<!-- Property binding workds here -->

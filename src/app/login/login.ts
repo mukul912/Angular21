@@ -6,4 +6,11 @@ import { Component } from '@angular/core';
   styleUrl: './login.css',
   templateUrl: './login.html',
 })
-export class Login {}
+export class Login {
+
+  btndisable=true;
+  inputReadonly=false;
+  toggle(){
+    this.btndisable = !this.btndisable;
+  }
+}
