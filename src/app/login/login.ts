@@ -8,6 +8,45 @@ import { Component, computed, effect, signal } from '@angular/core';
 })
 export class Login {
 
+  //effects in angular
+  
+  speed = signal(10);
+  color = "black";
+  constructor(){
+    effect(()=>{
+      console.log("speed:",this.speed());
+      if(this.speed()>=10 && this.speed()<80){
+        this.color="green";
+      }
+      if(this.speed()>=80 && this.speed()<120){
+        this.color="orange";
+      }
+      if(this.speed()>=120 ){
+        this.color="red";
+        alert("please lower your speed")
+      }
+
+    })
+  }
+  increaseSpeed(){
+    this.speed.set(this.speed()+10);
+  }  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
   // computersignals
   height =20;
   width = 100;
@@ -38,16 +77,16 @@ export class Login {
 
   count=signal(5);
 
-  constructor(){
-    effect(()=>{
-      console.log("this is data",this.data);
-      console.log("this is count ",this.count());
+  // constructor(){
+  //   effect(()=>{
+  //     console.log("this is data",this.data);
+  //     console.log("this is count ",this.count());
 
-      if(this.count()==10){
-        this.count.set(0);
-      }
-    })
-  }
+  //     if(this.count()==10){
+  //       this.count.set(0);
+  //     }
+  //   })
+  // }
 
   updateData(){
     this.data++;
