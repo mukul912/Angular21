@@ -2,9 +2,10 @@ import { Component, signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
 import { Profile } from './profile/profile';
 import { Login } from './login/login';
+import { Counter } from './counter/counter';
 
 @Component({
-  imports: [RouterOutlet,Profile ,Login],
+  imports: [RouterOutlet,Profile ,Login,Counter],
   selector: 'app-root',
   styleUrl: './app.css',
   templateUrl: './app.html',
