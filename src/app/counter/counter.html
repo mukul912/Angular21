@@ -4,3 +4,8 @@
 <button (click)="increaseCounter()">+</button>
 <button (click)="resetCounter()">Reset</button>
 <button (click)="decreaseCounter()">-</button>
+
+<p>Value : {{value()}}</p>
+<input type="text" (input)="changevalue($event.target.value)" [value]="value()">
+<button (click)="resetvalue()">Default button</button>
+

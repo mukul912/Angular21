@@ -23,4 +23,13 @@ export class Counter {
     this.counter.set(0);
   }
 
+  value:WritableSignal<string> = signal(' ');
+
+  resetvalue(){
+    this.value.set("Mukul Jain");
+  }
+  changevalue(val:string){
+    this.value.set(val);
+  }
+
 }
