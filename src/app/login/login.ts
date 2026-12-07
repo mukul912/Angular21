@@ -1,4 +1,4 @@
-import { Component, computed, effect, signal } from '@angular/core';
+import { Component, computed, effect, Signal, signal, WritableSignal } from '@angular/core';
 
 @Component({
   imports: [],
@@ -8,6 +8,24 @@ import { Component, computed, effect, signal } from '@angular/core';
 })
 export class Login {
 
+  //data type of signal 
+  //data:WritableSignal<string|number> = signal<number | string >("Anil");
+  users:WritableSignal<string[]> = signal(["Mukul","Jain","J"]);
+  speed2:Signal<number>=computed<number>(()=>90);
+  handleData2(){
+    //this.data.set(20);
+    this.users.update((item)=>[...item,'Microsoft']);
+    console.log(this.users());
+  }
+
+
+  
+  
+  
+  
+  
+  
+  
   //effects in angular
   
   speed = signal(10);
